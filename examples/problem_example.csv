@@ -1,0 +1,9 @@
+record_type,concentration,total,dead,notes
+treatment,0,20,0,zero concentration entered as a treatment
+treatment,1,20,0,
+treatment,2,20,25,dead exceeds total
+treatment,4,20.5,3,non-integer total
+treatment,8 mg/L,20,12,unit typed into cell
+treatment,"16,5",20,18,decimal comma
+treatment,32,20,,missing dead
+treatment,-1,20,2,negative concentration

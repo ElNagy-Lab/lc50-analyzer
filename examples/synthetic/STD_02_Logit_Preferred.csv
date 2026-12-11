@@ -1,0 +1,16 @@
+"Record_Type","Concentration","Exposed","Dead"
+"control",0,1000,10
+"treatment",1.23,1000,17
+"treatment",1.7,1000,37
+"treatment",2.35,1000,48
+"treatment",3.24,1000,100
+"treatment",4.47,1000,165
+"treatment",6.17,1000,257
+"treatment",8.51,1000,412
+"treatment",11.7,1000,574
+"treatment",16.2,1000,715
+"treatment",22.4,1000,849
+"treatment",30.8,1000,895
+"treatment",42.5,1000,940
+"treatment",58.7,1000,970
+"treatment",81,1000,981

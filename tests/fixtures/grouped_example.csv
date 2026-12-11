@@ -1,0 +1,9 @@
+record_type,concentration,total,dead,notes
+control,0,20,1,Dechlorinated tap water
+treatment,0.5,20,0,
+treatment,1,20,1,
+treatment,2,20,4,
+treatment,4,20,9,Batch A
+treatment,4,20,11,Batch B (same concentration; separate batch)
+treatment,8,20,15,
+treatment,16,20,20,

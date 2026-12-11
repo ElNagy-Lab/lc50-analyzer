@@ -1,0 +1,9 @@
+record_type,concentration,total,dead,notes
+control,0,30,3,
+treatment,0.25,30,4,
+treatment,0.5,32,7,
+treatment,1,38,18,
+treatment,2,30,24,
+treatment,4,30,29,
+treatment,8,30,30,
+treatment,16,30,30,
