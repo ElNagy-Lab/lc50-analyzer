@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LC50/LD50 Analyzer"
+version: 1.0.0
+doi: 10.5281/zenodo.25092596
+date-released: 2026-12-11
+license: GPL-3.0-only
+repository-code: "https://github.com/ElNagy-Lab/lc50-analyzer"
+url: "https://elnagy.shinyapps.io/lc50-analyzer/"
+type: software
+authors:
+  - family-names: Nagy
+    given-names: Mohamed
+    affiliation: Tanta University
+    orcid: "https://orcid.org/0009-0000-2197-7396"
+  - family-names: Shahen
+    given-names: Mohamed
+    affiliation: Tanta University
+    orcid: "https://orcid.org/0000-0003-3608-2581"
+  - family-names: Ageba
+    given-names: Mohamed
+    affiliation: Tanta University
+    orcid: "https://orcid.org/0000-0002-4598-8425"
+keywords:
+  - LC50
+  - LD50
+  - probit analysis
+  - dose-response
+  - R Shiny
+  - ecotoxicology
