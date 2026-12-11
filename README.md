@@ -1,5 +1,10 @@
 # LC50/LD50 Analyzer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25092596.svg)](https://doi.org/10.5281/zenodo.25092596)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
+**Online application:** https://elnagy.shinyapps.io/lc50-analyzer/
+
 A Shiny application for entering, validating and analysing toxicity bioassay data: an Excel-like data-entry sheet with live validation and a fixed control rule, Standard analysis (Probit/Logit with fiducial or delta-method limits) and Advanced analysis (12 `drc` candidate models with transparent model selection).
 
 ## Running
@@ -10,7 +15,9 @@ install.packages(c("shiny", "bslib", "rhandsontable", "DT", "readxl", "readr", "
                    "base64enc", "MASS", "testthat"))
 install.packages("drc")      # Advanced mode (developed against drc 4.0-0)
 install.packages("ecotox")   # optional: used only by the test suite
-shiny::runApp("lc50app")
+shiny::runGitHub("lc50-analyzer", "ElNagy-Lab")   # run directly from GitHub
+# or, after downloading/cloning this repository, from its root folder:
+# shiny::runApp()
 ```
 
 Developed against R 4.3, shiny 1.8, bslib 0.6, rhandsontable 0.3.9 (Handsontable 6.2.2). The UI font (IBM Plex Sans) loads from Google Fonts; without internet the browser falls back to the system font.
@@ -21,15 +28,16 @@ Use **Examples** in the header to open the examples dialog: 2 Standard-mode and 
 
 There is one data-entry format: one row per concentration batch with Concentration, Total Exposed and Dead (rows with the same concentration are allowed and are combined in the summary).
 
-## Deploying (private test link)
+## Deploying
+
+The public instance at https://elnagy.shinyapps.io/lc50-analyzer/ is deployed to shinyapps.io from the repository root:
 
 ```r
 files <- c("app.R", list.files("R", full.names = TRUE),
            list.files("www", recursive = TRUE, full.names = TRUE),   # includes www/guide/*.pdf
            "examples/problem_example.csv",
            list.files("examples/synthetic", pattern = "\\.csv$", full.names = TRUE))
-rsconnect::deployApp(appDir = ".", appFiles = files, appName = "lc50-test")
-# stop the link: rsconnect::terminateApp("lc50-test")
+rsconnect::deployApp(appDir = ".", appFiles = files, appName = "lc50-analyzer")
 ```
 
 R sources are kept pure ASCII (Arabic strings use `\\u` escapes) so they load identically in any locale, including Windows.
@@ -264,3 +272,19 @@ In the server, **Prepare analysis dataset** stores this object in `analysis_inpu
 - **Row unit column appears only after import.** It is shown only when imported data contain a unit column, to report mismatches.
 - **Clipboard.** Pasting uses Ctrl+V; the context menu has no "Paste" item because browsers often block clipboard reads from menus. Pasting from Excel was simulated in tests, not done with a real clipboard.
 - **Only checked in headless Chromium.** The interface has not been tested in other browsers or with assistive technology.
+
+## Reproducing the results of the paper
+
+The folder `paper/` contains the R scripts that produced every number, table and figure in the accompanying manuscript. See `paper/README.md`.
+
+## Citation
+
+If you use LC50/LD50 Analyzer, please cite the archived software:
+
+Nagy M, Shahen M, Ageba M. LC50/LD50 Analyzer (version 1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.25092596
+
+A `CITATION.cff` file is provided, so GitHub shows a "Cite this repository" button. The citation of the accompanying article will be added after publication.
+
+## License
+
+LC50/LD50 Analyzer is free software released under the GNU General Public License v3.0; see [LICENSE](LICENSE).
