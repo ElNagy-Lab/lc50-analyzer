@@ -1,0 +1,33 @@
+{
+  "title": "LC50/LD50 Analyzer",
+  "upload_type": "software",
+  "description": "R Shiny application for the analysis of quantal toxicity bioassays (LC50/LD50): spreadsheet-like data entry with live validation, a fixed control-mortality rule with automatic Abbott correction, Standard mode (probit/logit, LC1-LC99, fiducial or delta-method limits, heterogeneity factor) and Advanced mode (12 drc models with rule-based, explained model selection). Web application: https://elnagy.shinyapps.io/lc50-analyzer/",
+  "creators": [
+    {
+      "name": "Nagy, Mohamed",
+      "affiliation": "Tanta University",
+      "orcid": "0009-0000-2197-7396"
+    },
+    {
+      "name": "Shahen, Mohamed",
+      "affiliation": "Tanta University",
+      "orcid": "0000-0003-3608-2581"
+    },
+    {
+      "name": "Ageba, Mohamed",
+      "affiliation": "Tanta University",
+      "orcid": "0000-0002-4598-8425"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "keywords": [
+    "LC50",
+    "LD50",
+    "probit analysis",
+    "dose-response",
+    "Abbott correction",
+    "model selection",
+    "R Shiny",
+    "ecotoxicology"
+  ]
+}
